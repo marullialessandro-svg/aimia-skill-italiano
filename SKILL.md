@@ -26,18 +26,20 @@ con uno screenshot e ragionare, non cliccare alla cieca.
   altrui è dell'utente. Per personaggi noti e loghi proporre una versione originale, e
   avvisare se il pezzo è da vendere.
 
-## Un solo ok, all'inizio
+## Un ok all'inizio, poi la scelta dell'immagine
 
 Leggere sul sito prove gratuite e crediti rimasti, poi riassumere in poche righe e chiedere
 **una** conferma che copra tutto:
 
 - cosa verrà creato, altezza in mm, numero di colori, stampante;
-- generatore scelto e costo: "prova gratuita" oppure il massimo di crediti;
+- generatore scelto e costo: "prova gratuita" oppure il massimo di crediti, contando
+  anche le 4 immagini;
 - il download del file (nome proposto da Aimia, da makerworld.com, nella cartella dei download).
 
 Se manca un dato, usare: 100 mm di altezza, 4 colori, ugello 0.4, 3MF; e dirlo.
 
-Dopo l'ok procedere senza altre domande. Tornare a chiedere solo se il costo supera quello
+Dopo l'ok fermarsi una volta sola, per far scegliere all'utente una delle 4 immagini
+(punto 1); poi procedere senza altre domande. Tornare a chiedere solo se il costo supera quello
 approvato o se il risultato è da rifare: **ogni rigenerazione si paga di nuovo**.
 **Mai comprare crediti né convertire Punti**: lo fa l'utente.
 
@@ -51,12 +53,16 @@ Se l'utente ha già una foto adatta, passare al punto 2. Altrimenti:
    thick solid shapes, no thin parts, no floating parts, 4 flat solid colors, plain light background`
    La base piatta aiuta l'adesione; forme spesse e niente parti sospese evitano rotture.
 3. Lasciare acceso **Optimize for 3D generation** (icona dei cursori).
-4. Lasciare **Multiple** con 4 modelli: con la prova gratuita, 4 immagini contano come
-   **una** prova. A crediti invece si paga ogni immagine (5-10 l'una): sceglierne uno.
+4. Lasciare **Multiple** con 4 modelli, **sempre**: l'utente deve vedere 4 proposte. Con la
+   prova gratuita contano come **una** prova; a crediti si paga ogni immagine (5-10 l'una,
+   quindi circa 20-40 in tutto): dirlo nell'ok iniziale.
 5. Rileggere il numero su **Generate**, poi premere. Pronte in circa un minuto.
 
-Scegliere l'immagine con il soggetto intero, non tagliato ai bordi, con parti spesse e ben
-staccate dallo sfondo. Se l'utente vuole scegliere, mostrargliele prima di spendere altro.
+**L'immagine la sceglie sempre l'utente.** Mostrargli in chat tutte e 4 le proposte, numerate
+da 1 a 4, e dire in una riga quale si consiglia per la stampa: soggetto intero, non tagliato
+ai bordi, parti spesse e ben staccate dallo sfondo. Poi fermarsi e aspettare la risposta: non
+avviare il modello 3D prima. Se nessuna gli piace, dire quanto costa rigenerarle e rifarle
+solo con il suo ok.
 
 ## 2. Modello 3D
 

@@ -1,6 +1,6 @@
 # aimia-modelli-3d – skill in italiano per creare modelli 3D con Aimia
 
-Una skill per Claude che **usa Aimia al posto tuo**. Aimia è lo studio IA di [MakerWorld](https://makerworld.com) (Bambu Lab). Tu descrivi l'oggetto; Claude scrive il prompt, genera l'immagine, la trasforma in modello 3D, riduce i colori per l'AMS, esporta il file e lo controlla.
+Una skill per Claude che **usa Aimia al posto tuo**. Aimia è lo studio IA di [MakerWorld](https://makerworld.com) (Bambu Lab). Tu descrivi l'oggetto; Claude scrive il prompt e ti mostra quattro proposte; tu scegli la migliore e lui la trasforma in modello 3D, riduce i colori per l'AMS, esporta il file e lo controlla.
 
 ## ⚠️ Prima di usarla: le condizioni di MakerWorld
 
@@ -15,6 +15,7 @@ Prove del 28 dicembre 2026, con Aimia in versione Beta, Windows 11, Claude Code 
 | Passaggio | Esito |
 |---|---|
 | Da testo a 4 immagini | riuscito, circa 1 minuto |
+| Scelta della proposta da parte tua | **non ancora provata** (nella prova ha scelto Claude) |
 | Da immagine a modello 3D (Tripo H3.5) | riuscito, circa 7 minuti |
 | Riduzione a 4 colori | riuscita, circa 3 minuti |
 | Esportazione 3MF per Bambu Lab X2D | riuscita |
@@ -35,7 +36,7 @@ Prove del 28 dicembre 2026, con Aimia in versione Beta, Windows 11, Claude Code 
 
 ## Costi
 
-La skill è gratuita. Aimia offre poche prove gratuite, poi usa i crediti di MakerLab. La skill legge il costo prima di ogni generazione, chiede conferma e **non compra mai crediti**.
+La skill è gratuita. Aimia offre poche prove gratuite, poi usa i crediti di MakerLab. La skill legge il costo prima di ogni generazione, chiede conferma e **non compra mai crediti**. Le quattro proposte contano come una sola prova gratuita; a crediti si paga ogni immagine (5-10 l'una, il 28 dicembre 2026).
 
 ## Installazione
 
@@ -51,7 +52,7 @@ Su macOS e Linux: `~/.claude/skills/aimia-modelli-3d/` (non provato). Poi apri u
 
 > Creami con Aimia un gufo cicciottello che legge un libro, alto 8 cm, 4 colori.
 
-Claude riassume cosa farà e quanto costa, aspetta il tuo ok, poi lavora fino al file controllato.
+Claude riassume cosa farà e quanto costa e aspetta il tuo ok. Poi ti mostra quattro proposte: ne scegli una e lui lavora fino al file controllato.
 
 ## Il controllo del file, anche da solo
 
