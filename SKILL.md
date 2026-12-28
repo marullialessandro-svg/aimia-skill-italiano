@@ -131,10 +131,14 @@ I colori sono PLA Basic generici con tinte calcolate da Aimia: l'utente li abbin
 bobine in Bambu Studio. Il 3MF ha già i supporti ad albero attivi. Per orientamento, supporti,
 AMS e slicing usare una skill dedicata a Bambu Studio, se installata.
 
-**Lo slicing va fatto nella finestra di Bambu Studio**, non da riga di comando: con il riccio
-la riga di comando ha dato l'errore -102 ("G-code in unprintable area", X2D) anche spostando la
-torre di spurgo, e si è chiusa da sola forzando gli ugelli. La causa non è stata trovata e lo
-slicing nella finestra non è stato provato: dire all'utente di guardare lì gli avvisi.
+**Lo slicing va fatto nella finestra di Bambu Studio.** Sulle stampanti a due ugelli (X2D)
+guardare subito la **torre di spurgo**: nel file di Aimia può finire fuori dalla zona che
+entrambi gli ugelli raggiungono, e lo slicing dà l'errore -102 ("G-code in unprintable area").
+Rimedio provato il 2026-12-28: trascinarla dentro il piatto, lontano dalla fascia "Left nozzle
+only area", e rifare lo slicing. Il riccio a 50 mm è venuto 7 h 49 min e 118 g, torre e supporti
+compresi. Da riga di comando l'errore è rimasto anche spostando la torre: non usarla.
+Bambu Studio avvisa che il modello ha più di un milione di triangoli: lo slicing riesce lo
+stesso, "Semplifica modello" serve solo se è troppo lento.
 
 ## Alla fine riferire
 
@@ -150,6 +154,7 @@ Non dire "pronto per la stampa" se il controllo non è stato fatto. Chiudere le 
 | `get_page_text` non trova niente | Usare screenshot, `find` e `read_page` |
 | "Edit model" sembra non fare niente | Si è aperta un'altra scheda |
 | Modello sospeso dopo il ridimensionamento | Position Z = metà altezza |
+| Errore -102 nello slicing (X2D) | Torre di spurgo fuori zona: spostarla dentro il piatto |
 | Generazione fallita | Secondo MakerWorld prova o crediti tornano indietro: verificarlo prima di riprovare |
 | Crediti insufficienti | Proporre un generatore più economico, oppure fermarsi: li compra l'utente |
 

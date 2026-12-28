@@ -19,11 +19,12 @@ Prove del 28 dicembre 2026, con Aimia in versione Beta, Windows 11, Claude Code 
 | Riduzione a 4 colori | riuscita, circa 3 minuti |
 | Esportazione 3MF per Bambu Lab X2D | riuscita |
 | Controllo del file: misure, corpi, bordi aperti | riuscito, nessun problema trovato |
-| Slicing da riga di comando con Bambu Studio | **non riuscito** (errore -102): va fatto nella finestra del programma |
+| Slicing nella finestra di Bambu Studio (X2D) | riuscito, dopo aver spostato la torre di spurgo dentro il piatto |
+| Slicing da riga di comando | **non riuscito** (errore -102) |
 | Partenza da una foto tua | **non provata**; la foto va trascinata a mano nella pagina |
 | Stampa reale | **non ancora fatta** |
 
-È stato provato un solo modello, un riccio con chiave inglese alto 100 mm. Aimia cambia spesso: nomi, prezzi e pulsanti possono essere diversi.
+È stato provato un solo modello, un riccio con chiave inglese: esportato alto 100 mm, slicing fatto a 50 mm. Aimia cambia spesso: nomi, prezzi e pulsanti possono essere diversi.
 
 ## Requisiti
 
